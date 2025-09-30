@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CBUM - Hobbies</title>
+	<style>
+		body { font-family: 'Inter', 'Segoe UI', sans-serif; background: #f8f9fa; margin: 0; padding: 0; min-height: 100vh; color: #2d3748; }
+		nav { background: #ffffff; box-shadow: 0 2px 4px rgba(0,0,0,0.1); display: flex; justify-content: center; gap: 0; padding: 0; }
+		nav a { color: #4a5568; text-decoration: none; font-size: 1rem; padding: 1.2rem 2rem; transition: all 0.2s; font-weight: 500; border-bottom: 3px solid transparent; }
+		nav a.active { color: #ff6b35; border-bottom-color: #ff6b35; background: #fff8f6; }
+		nav a:hover { color: #ff6b35; background: #fff8f6; }
+		.content { max-width: 800px; margin: 3rem auto; background: #ffffff; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); padding: 3rem; }
+		h1 { color: #1a202c; font-size: 2.5rem; font-weight: 700; text-align: center; margin-bottom: 0.5rem; letter-spacing: -0.025em; }
+		h2 { color: #ff6b35; font-size: 1.5rem; font-weight: 600; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.75rem; margin-top: 2rem; }
+		h3 { color: #2d3748; font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; }
+		ul { padding-left: 1.5rem; margin: 1.5rem 0; }
+		li { margin-bottom: 1rem; line-height: 1.6; color: #4a5568; font-size: 1rem; }
+		li strong { color: #2d3748; }
+		p { line-height: 1.7; color: #4a5568; font-size: 1rem; margin-bottom: 1.5rem; }
+		.hobby-image { width: 100%; max-width: 350px; height: auto; border-radius: 8px; margin: 2rem auto; display: block; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+		.hobby-section { background: #f7fafc; border: 1px solid #e2e8f0; padding: 2rem; border-radius: 8px; margin: 2rem 0; border-left: 4px solid #ff6b35; }
+		.hobby-section img { width: 100%; max-width: 300px; height: auto; border-radius: 8px; margin: 1.5rem auto; display: block; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+		.grid-images { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 3rem 0; }
+	</style>
+</head>
+<body>
+	<nav>
+		<a href="index.html">Biografía</a>
+		<a href="hobbies.html" class="active">Hobbies</a>
+		<a href="video.html">Poses Míticas</a>
+	</nav>
+	<div class="content">
+		<h1>Chris Bumstead (CBUM)</h1>
+		<h2>Hobbies y Actividades</h2>
+		
+		<div class="hobby-section">
+			<h3>💪 Entrenamiento y Competición</h3>
+			<img src="src/Posing.jpg" alt="CBUM en competición mostrando su físico" />
+			<p><strong>Entrenamiento de fuerza y culturismo:</strong> Su pasión principal, dedicando horas diarias al perfeccionamiento de su físico. CBUM es conocido por su disciplina inquebrantable y su búsqueda constante de la perfección estética.</p>
+		</div>
+
+		<div class="hobby-section">
+			<h3>🏆 Logros y Reconocimientos</h3>
+			<img src="src/5WinOlympia.png" alt="Victorias de CBUM en Mr. Olympia" />
+			<p><strong>Colección de trofeos:</strong> Sus múltiples victorias en Mr. Olympia Classic Physique no solo son logros deportivos, sino también una fuente de inspiración y motivación para seguir mejorando.</p>
+		</div>
+
+		<div class="hobby-section">
+			<h3>👨‍👩‍👧‍👦 Vida Familiar</h3>
+			<img src="src/CBUMFAMILY.jpg" alt="CBUM disfrutando tiempo con su familia" />
+			<p><strong>Tiempo con familia y mascotas:</strong> Valora mucho los momentos con sus seres queridos. Después de anunciar su retiro, ha puesto especial énfasis en disfrutar más tiempo de calidad con su familia.</p>
+		</div>
+
+		<div class="hobby-section">
+			<h3>🍳 Gastronomía Saludable</h3>
+			<img src="src/CokingCbum.png" alt="CBUM disfrutando de la gastronomía saludable" />
+				<p><strong>Cocinar recetas saludables:</strong> Experimenta con comidas nutritivas que complementen su dieta de culturista, siempre buscando el equilibrio perfecto entre sabor y nutrición.</p>
+		</div>
+
+		<div class="grid-images">
+			<div class="hobby-section">
+			<h3>🌲 Actividades al Aire Libre</h3>
+			<img src="src/Travelcbum.png" alt="CBUM disfrutando de la naturaleza" />
+				<p><strong>Senderismo y naturaleza:</strong> Disfruta de la naturaleza y actividades como caminar por montañas, lo que le ayuda a desconectar del estrés del entrenamiento intenso.</p>
+			</div>
+		</div>
+		
+		<div class="grid-images">
+			<div class="hobby-section">
+			<h3>Crear contenido educativo:</h3>
+			<img src="src/FansCBUM.png" alt="CBUM disfrutando de estar con sus fans" />
+				<p><strong>Interacción con fans:</strong> CBUM valora mucho la conexión con sus seguidores, compartiendo su viaje y experiencias a través de las redes sociales.</p>
+			</div>
+		</div>
+
+		<ul>
+			<li><strong>Videojuegos:</strong> En su tiempo libre disfruta jugando diversos videojuegos para relajarse</li>
+			<li><strong>Leer sobre fitness:</strong> Se mantiene actualizado con las últimas investigaciones en entrenamiento y nutrición</li>
+			<li><strong>Fotografía y modelaje:</strong> Participa en sesiones fotográficas profesionales que capturan su estética única</li>
+		</ul>
+		
+		<p style="text-align: center; font-style: italic; margin-top: 2rem; font-size: 1.2rem; color: #667eea;">
+			CBUM ha demostrado que más allá de ser un atleta de élite, es una persona multifacética que disfruta de la vida en todas sus dimensiones. 🌟
+		</p>
+	</div>
+</body>
+</html>
